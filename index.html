@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Calcula tu Indice de Masa Corporal</title>
+  </head>
+
+  <body>
+    <h1>¿Que es el IMC?</h1>
+
+    <p>
+      El índice de masa corporal (IMC) es una medida ampliamente utilizada en la
+      Medicina para evaluar la adecuación del peso corporal de una persona en
+      relación con su altura. Representa una fórmula sencilla: el peso del
+      individuo en kilogramos dividido por el cuadrado de su altura en metros
+      (kg/m²). Esta herramienta diagnóstica se emplea para identificar
+      categorías de peso que pueden llevar a problemas de salud.
+    </p>
+
+    <h2>Calcula tu IMC</h2>
+
+    <form id="calcularIMC">
+      <label for="Peso">Peso:</label>
+      <input type="number" step="0.01" id="Peso" placeholder="75Kg" />
+
+      <label for="Altura">Altura:</label>
+      <input type="number" step="0.01" id="Altura" placeholder="1.70m" />
+
+      <input type="submit" value="Calcular" />
+
+      <output type="Resultado">
+        <div>Resultado:</div>
+      </output>
+
+      <br><br>
+
+      <button type="button" id="verhistorial">Ver historial</button>
+
+      <button type="button" id="descargarHistorial">Descargar historial</button>
+
+      <br><br>
+
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Peso</th>
+            <th>Altura</th>
+            <th>IMC</th>
+          </tr>
+        </thead>
+
+        <tbody id="tablaregistros">
+        </tbody>
+      </table>
+
+    </form>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>
